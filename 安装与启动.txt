@@ -1,0 +1,24 @@
+﻿圣骑士莉卡物语 · 附赠回想 VR 1.10
+安装与启动
+
+适用环境
+　Windows 10 / 11 x64，已安装《圣骑士莉卡物语》PC 版，游戏主程序名为 HolyKnightRicca.exe。本包按 Unity 2021.3.29f1 的 Windows IL2CPP 版制作。电脑需要能运行游戏的 Direct3D 11 显卡、支持 PC OpenXR 的头显、左右手柄，以及在该电脑上运行并设为活动 OpenXR 运行环境的头显软件。
+
+首次安装
+　1. 退出游戏。打开 HolyKnightRicca.exe 所在文件夹。
+　2. 将本压缩包内的全部内容解压到该文件夹。确认 HolyKnightRicca.exe、启动头显回想.vbs、winhttp.dll、BepInEx 和 dotnet 位于同一层。游戏可放在不同盘符。
+　3. 连接头显和手柄，开启平时使用的 PC VR 连接及 OpenXR 运行环境。双击“启动头显回想.vbs”。在头显中选择“进入附赠回想”。
+　4. 双击游戏原有主程序仍可普通游玩。在标题、画廊或回想中，F8 可开关 VR。
+　系统关闭了 Windows 脚本宿主时，可以给 HolyKnightRicca.exe 创建快捷方式，在“目标”末尾的引号后空一格并加上 --ricca-bonus-vr -force-d3d11 。
+
+已经装过插件
+　已有同一加载器（BepInEx 6.0.0-be.729，Unity IL2CPP x64）时，退出游戏，只复制 BepInEx/plugins/RiccaBonusVR 文件夹和“启动头显回想.vbs”即可升级。原有插件和本机设置可继续使用。
+　如果已经使用其他版本加载器或不同的 winhttp.dll，请在独立的游戏副本使用本完整包，避免覆盖其他模组依赖。
+
+使用与排查
+　包内附加载器、.NET 运行库、游戏接口和 OpenXR 加载库，安装步骤可离线完成。游戏读取所在电脑当前的回想及服装存档。操作详见《使用说明.txt》。
+　如果游戏有画面但头显没有画面，先确认头显软件显示 PC 已连接、活动 OpenXR 运行环境已设置，再按 F8 重试。
+　启动信息在游戏目录 BepInEx/LogOutput.log。加载成功时可看到 Ricca Bonus VR 1.10.0，提交双眼画面后可看到 First binocular projection submitted。
+
+卸载
+　退出游戏后移走 BepInEx/plugins/RiccaBonusVR 和“启动头显回想.vbs”即可。其他模组使用的加载器可以继续保留。
